@@ -1138,7 +1138,7 @@ def modernize_forever_argparse(args):
     return 0
 
 @operatornotify.main_decorator(subject='sb', notify_every_line=NOTIFY_EVERY_LINE)
-@vlogging.main_decorator
+@vlogging.main_decorator(log=log)
 def main(argv):
     parser = argparse.ArgumentParser()
     subparsers = parser.add_subparsers()

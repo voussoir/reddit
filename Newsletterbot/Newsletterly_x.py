@@ -957,7 +957,7 @@ def main_once():
     log.info('There are %d active subscriptions', count_subscriptions())
 
 @operatornotify.main_decorator(subject='Newsletterly', notify_every_line=True)
-@vlogging.main_decorator
+@vlogging.main_decorator(log=log)
 def main(argv):
     global r
     global NOSEND
